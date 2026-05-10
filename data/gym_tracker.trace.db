@@ -1,0 +1,9 @@
+2026-05-10 20:04:10.083612+08:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "DELETE FROM workout_sets      WHERE  (workout_exercise_id IN ([*]))"; expected "INTERSECTS (, NOT, EXISTS, UNIQUE, INTERSECTS"; SQL statement:
+DELETE FROM workout_sets      WHERE  (workout_exercise_id IN ()) [42001-224]
+2026-05-10 20:04:16.269615+08:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "DELETE FROM workout_sets      WHERE  (workout_exercise_id IN ([*]))"; expected "INTERSECTS (, NOT, EXISTS, UNIQUE, INTERSECTS"; SQL statement:
+DELETE FROM workout_sets      WHERE  (workout_exercise_id IN ()) [42001-224]
+2026-05-10 20:04:58.307534+08:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "DELETE FROM workout_sets      WHERE  (workout_exercise_id IN ([*]))"; expected "INTERSECTS (, NOT, EXISTS, UNIQUE, INTERSECTS"; SQL statement:
+DELETE FROM workout_sets      WHERE  (workout_exercise_id IN ()) [42001-224]
